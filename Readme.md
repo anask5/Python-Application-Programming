@@ -44,5 +44,5 @@ Make sure you have Python 3.x installed along with Jupyter Notebook or JupyterLa
 ### Installation & Usage
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/anask5/](https://github.com/anask5/)<Python-Application-Programming>.git
-   cd <Python-Application-Programming>
+   git clone https://github.com/anask5/](https://github.com/anask5/)<Python-Application-Programming.git
+   cd Python-Application-Programming
